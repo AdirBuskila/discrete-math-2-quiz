@@ -60,7 +60,7 @@ S2 = ('<div class="qstem"><span class="qid">חלק 2</span>כמה פונקציו
 S3 = ('<div class="qstem"><span class="qid">חלק 3</span>כמה פונקציות $f:\\{1,\\dots,5\\}\\to\\{1,\\dots,5\\}$ '
       '<b>אינן</b> חח״ע ומקיימות $f(1)=1$?</div>')
 IE6 = w.formula("a-ie", "$3^6-3\\cdot2^6+3\\cdot1^6$", "sm") + w.formula("a-eq", "$729-192+3=540$")
-SL2 = pm.slots("b", ["3", "$f(2)=3$", "10"], labels=["$f(1)$", "", "$f(3)\\le f(4)$"], fixed=(1,),
+SL2 = pm.slots("b", ["3", "1", "10"], labels=["$f(1)$", "$f(2)=3$", "$f(3)\\le f(4)$"], fixed=(1,),
                result="$3\\cdot1\\cdot10=30$")
 
 # ---------------------------------------------------------------- scenes
