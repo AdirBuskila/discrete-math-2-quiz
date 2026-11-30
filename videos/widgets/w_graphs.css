@@ -1,0 +1,52 @@
+/* graphs-course widgets (w_graphs.py), every class prefixed gr- */
+svg.gr-graph{overflow:visible;display:block;flex:none}
+svg.gr-graph .gr-e{stroke:#aab0dd;stroke-width:4;stroke-linecap:round}
+svg.gr-graph .gr-ex{stroke:#2dd4bf;stroke-width:4;stroke-dasharray:12 9;stroke-linecap:round}
+svg.gr-graph .gr-o{stroke-width:10;stroke-linecap:round}
+svg.gr-graph .gr-o-hl{stroke:#fbbf24}
+svg.gr-graph .gr-o-ok{stroke:#2dd4bf}
+svg.gr-graph .gr-o-bad{stroke:#fb7185}
+svg.gr-graph .gr-n{fill:#22254a;stroke:#c9cdf0;stroke-width:3}
+svg.gr-graph .gr-nA{fill:#0f766e;stroke:#2dd4bf;stroke-width:4}
+svg.gr-graph .gr-nB{fill:#92400e;stroke:#fbbf24;stroke-width:4}
+svg.gr-graph .gr-mk{fill:rgba(251,191,36,.16);stroke:#fbbf24;stroke-width:5}
+svg.gr-graph .gr-nl{font-family:"Segoe UI",Arial,sans-serif;font-weight:700;font-size:28px;fill:#fff;
+  text-anchor:middle;dominant-baseline:central}
+svg.gr-graph .gr-lab{font-family:"Segoe UI",Arial,sans-serif;font-size:27px;font-weight:700;fill:#fbbf24;
+  text-anchor:middle;dominant-baseline:central;stroke:#0a0c18;stroke-width:6;paint-order:stroke}
+svg.gr-graph .gr-lab.gr-c2{fill:#2dd4bf}
+svg.gr-graph .gr-lab.gr-c3{fill:#c4b5fd}
+svg.gr-graph .gr-qb{fill:#0a0c18;stroke:#fbbf24;stroke-width:2.5}
+svg.gr-graph .gr-q{font-family:"Segoe UI",Arial,sans-serif;font-size:21px;font-weight:700;fill:#fbbf24;
+  text-anchor:middle;dominant-baseline:central}
+
+/* Havel-Hakimi rows */
+.gr-hh{display:flex;flex-direction:column;align-items:center;gap:12px;direction:ltr}
+.gr-hrow{display:flex;align-items:center;gap:8px}
+.gr-hi{width:44px;font-size:24px;color:var(--muted);text-align:center}
+.gr-c{display:inline-flex;align-items:center;justify-content:center;width:62px;height:62px;box-sizing:border-box;
+  border:2px solid var(--line);border-radius:12px;background:var(--card);font-family:"Cambria Math",serif;font-size:36px}
+.gr-c.gr-hd{border-color:var(--warn);color:var(--warn);text-decoration:line-through}
+.gr-c.gr-dec{border-color:var(--brand);background:rgba(45,212,191,.14)}
+.gr-c.gr-neg{border-color:var(--bad);color:var(--bad);background:rgba(251,113,133,.14)}
+.gr-verdict{font-size:36px;font-weight:700;padding:6px 26px;border-radius:999px;direction:rtl}
+.gr-verdict.ok{color:var(--ok);background:rgba(52,211,153,.13)}
+.gr-verdict.bad{color:var(--bad);background:rgba(251,113,133,.13)}
+
+/* proof steps, tables, layout */
+.gr-steps{display:flex;flex-direction:column;gap:12px;width:100%;direction:rtl}
+.gr-steps>div{font-size:30px;line-height:1.45;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:8px 20px}
+.gr-steps>div .n{display:inline-block;min-width:34px;font-weight:700;color:var(--brand)}
+.gr-steps.gr-sm>div{font-size:27px;padding:6px 18px}
+.gr-tab{border-collapse:separate;border-spacing:0;background:var(--card2);border:1px solid var(--line);border-radius:14px;
+  direction:rtl;font-size:32px}
+.gr-tab th,.gr-tab td{padding:10px 26px;text-align:center;border-bottom:1px solid var(--line);white-space:nowrap}
+.gr-tab thead th{color:var(--muted);font-weight:600}
+.gr-tab tbody tr:last-child>*{border-bottom:none}
+.gr-stack{display:flex;flex-direction:column;align-items:center;gap:24px;width:100%}
+.gr-row{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:40px;width:100%}
+.gr-col{display:flex;flex-direction:column;align-items:center;gap:10px}
+.gr-cap{font-size:28px;color:var(--muted);direction:rtl;text-align:center}
+.gr-big{font-size:42px;direction:ltr;text-align:center}
+.gr-stem{font-size:31px;line-height:1.45}
+.card.gr-sm{font-size:29px;line-height:1.4}
