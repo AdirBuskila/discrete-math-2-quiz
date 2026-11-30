@@ -1,0 +1,22 @@
+/* recurrence-course widgets (w_recurrence.py), every class prefixed rc- */
+.rc-wrap{display:flex;flex-direction:column;align-items:center;gap:18px;width:100%}
+.rc-cap{font-size:32px;color:var(--muted);direction:rtl}
+.rc-steps{display:flex;flex-direction:column;align-items:center;gap:16px;width:100%;line-height:1.35}
+.rc-line{direction:rtl;text-align:center;max-width:1040px}
+.rc-terms{border-collapse:separate;border-spacing:0;background:var(--card2);border:1px solid var(--line);border-radius:14px;
+  font-size:36px;direction:ltr}
+.rc-terms th,.rc-terms td{padding:10px 22px;text-align:center;min-width:64px;white-space:nowrap}
+.rc-terms th{color:var(--muted);font-weight:600;border-inline-end:1px solid var(--line)}
+.rc-terms tr.rc-n>*{border-bottom:1px solid var(--line);color:var(--muted)}
+svg.rc-bars{overflow:visible}
+svg.rc-bars .rc-axis{stroke:#c9cdf0;stroke-width:2.5}
+svg.rc-bars .rc-bar{fill:rgba(45,212,191,.55);stroke:var(--brand);stroke-width:2.5}
+svg.rc-bars .rc-val{font-family:"Segoe UI",sans-serif;font-size:26px;fill:var(--ink);text-anchor:middle}
+svg.rc-bars .rc-tick{font-family:"Cambria Math",serif;font-size:28px;fill:var(--muted);text-anchor:middle}
+svg.rc-bars .rc-k{stroke:var(--warn);stroke-width:3.5;stroke-dasharray:14 10}
+svg.rc-bars .rc-klab{font-family:"Cambria Math",serif;font-size:28px;fill:var(--warn);text-anchor:end}
+.rc-tab{border-collapse:separate;border-spacing:0;background:var(--card2);border:1px solid var(--line);border-radius:14px;
+  direction:rtl;font-size:32px}
+.rc-tab th,.rc-tab td{padding:11px 26px;text-align:center;border-bottom:1px solid var(--line);white-space:nowrap}
+.rc-tab thead th{color:var(--muted);font-weight:600}
+.rc-tab tbody tr:last-child>*{border-bottom:none}
