@@ -15,3 +15,24 @@
 .pm-tab th,.pm-tab td{padding:12px 30px;text-align:center;border-bottom:1px solid var(--line);white-space:nowrap}
 .pm-tab thead th{color:var(--muted);font-weight:600}
 .pm-tab tbody tr:last-child>*{border-bottom:none}
+/* P02..P08 additions */
+.pm-grid{display:grid;column-gap:46px;row-gap:12px;justify-content:center;direction:ltr}
+.pm-perm{display:flex;align-items:center;gap:14px}
+.pm-row{display:flex;gap:6px}
+.pm-c{display:inline-flex;width:54px;height:54px;box-sizing:border-box;align-items:center;justify-content:center;
+  border:2px solid #c9cdf0;border-radius:10px;font-family:"Cambria Math",serif;font-size:32px;background:var(--card)}
+.pm-c.fix{border-color:var(--warn);background:rgba(251,191,36,.18);color:#fff}
+.pm-c.blk{border-color:var(--brand);background:rgba(45,212,191,.16)}
+.pm-tag{font-size:28px;color:var(--muted);direction:rtl;white-space:nowrap}
+.pm-objs{display:flex;gap:22px;align-items:center;justify-content:center;direction:ltr}
+.pm-obj{display:flex;gap:6px;padding:8px;border-radius:14px;border:3px solid transparent}
+.pm-obj.blk{border-color:var(--brand);background:rgba(45,212,191,.10)}
+.pm-obj .pm-c{width:84px;height:84px;font-size:46px}
+.pm-terms{display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:center;align-items:center;direction:ltr;
+  font-size:40px;max-width:1000px}
+.pm-venn{display:block}
+.pm-vc{fill:rgba(45,212,191,.08);stroke:#c9cdf0;stroke-width:3}
+.pm-vc.vB{fill:rgba(56,189,248,.08)}
+.pm-vc.vC{fill:rgba(251,191,36,.07)}
+.pm-vn{font-family:"Segoe UI",sans-serif;font-size:30px;fill:var(--muted)}
+.pm-vt{font-family:"Cambria Math",serif;font-size:40px;fill:#fff}
